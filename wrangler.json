@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "kaven-studio",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "33c2b836-93a6-4185-a15c-ebf2fb731f3f",
+			"database_name": "kaven-studio-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
